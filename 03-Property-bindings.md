@@ -16,8 +16,8 @@
   </div>
 </div>`
 
-2. card.component.ts -_ Add 'flipped' property and assign it to 'true'_
-3. card.component.ts -_ Add 'shield' property and assign it to 'url("../../assets/shield.svg")'_
+2. card.component.ts - _Add 'flipped' property and assign it to 'true'_
+3. card.component.ts - _Add 'shield' property and assign it to 'url("../../assets/shield.svg")'_
 4. card.component.ts - _Add 'image' property and assign it to '../../../../assets/viking_happy.svg'_
 5. card.component.ts - _Add 'name' property and assign it to 'Happy Viking'_
 

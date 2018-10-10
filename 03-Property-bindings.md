@@ -1,6 +1,6 @@
 # Exercise: Create 'card' component using Angular CLI
 1. terminal - _create card component_
-2. app.component.html - _Insert component into template_
+2. app.component.html - _Insert 'card' component into template_
 
 # Exercise: Insert 'card' markup and properties
 1. card.component.html - _insert following markup_

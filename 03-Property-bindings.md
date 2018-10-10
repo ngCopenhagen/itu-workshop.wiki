@@ -24,7 +24,7 @@
 4. card.component.ts - _Add 'image' property and assign it to '../../../../assets/viking_happy.svg'_
 5. card.component.ts - _Add 'name' property and assign it to 'Happy Viking'_
 
-# Add flipped class, and background for front and back of card using property bindings
+# Exercise: Add flipped class, and background for front and back of card using property bindings
 1. card.component.html - _Add 'flipped' class to card-container if card is flipped_
 2. card.component.html - _Add background image style as 'shield' property to front and back of the card_
 3. card.component.html - _Add image source and alternative text using image and name properties_

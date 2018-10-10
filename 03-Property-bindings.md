@@ -4,7 +4,8 @@
 # Exercise: Insert 'card' markup and properties
 1. card.component.html - _insert following markup_
 
-`<div class="card-container">
+```html
+<div class="card-container">
   <div class="card">
     <div class="front">
       <!-- front content -->
@@ -14,7 +15,8 @@
       <img src="" alt="">
     </div>
   </div>
-</div>`
+</div>
+```
 
 2. card.component.ts - _Add 'flipped' property and assign it to 'true'_
 3. card.component.ts - _Add 'shield' property and assign it to 'url("../../assets/shield.svg")'_

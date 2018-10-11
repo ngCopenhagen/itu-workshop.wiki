@@ -25,6 +25,57 @@
 3. card.component.ts - _Add 'shield' property and assign it to 'url("../../assets/shield.svg")'_
 4. card.component.ts - _Add 'image' property and assign it to '../../../../assets/viking_happy.svg'_
 5. card.component.ts - _Add 'name' property and assign it to 'Happy Viking'_
+6. 
+```scss
+$width: 100px;
+$height: $width;
+
+.card-container {
+  perspective: 1000px;
+}
+
+.card-container.flipped .card {
+  transform: rotateY(180deg);
+}
+
+.card-container,
+.front,
+.back {
+  width: $width;
+  height: $height;
+}
+
+.card {
+  transition: 0.6s;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.front, .back {
+  //background: url('../../assets/shield.svg') no-repeat;
+  backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.front {
+  z-index: 2;
+  transform: rotateY(0deg);
+}
+
+.back {
+  transform: rotateY(180deg);
+
+  img {
+    width: 50%;
+    height: 50%;
+  }
+}
+```
 
 ***
 

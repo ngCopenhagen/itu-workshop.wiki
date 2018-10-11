@@ -25,7 +25,7 @@
 3. card.component.ts - _Add 'shield' property and assign it to 'url("../../assets/shield.svg")'_
 4. card.component.ts - _Add 'image' property and assign it to '../../../../assets/viking_happy.svg'_
 5. card.component.ts - _Add 'name' property and assign it to 'Happy Viking'_
-6. 
+6. card.component.scss - Add the styling to the card component
 ```scss
 $width: 100px;
 $height: $width;

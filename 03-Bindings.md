@@ -35,6 +35,6 @@
 
 ***
 
-* [Read more - property binding](https://angular.io/guide/template-syntax#property-binding--property-)
-* [Read more - class binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
-* [Read more - style binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
+* [Read more - property bindings](https://angular.io/guide/template-syntax#property-binding--property-)
+* [Read more - class bindings](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
+* [Read more - style bindings](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)

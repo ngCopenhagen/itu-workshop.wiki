@@ -28,7 +28,7 @@
 
 ***
 
-# Exercise: Add flipped class, and background for front and back of card using property bindings
+# Exercise: Add flipped class, and background for front and back of card using bindings
 1. card.component.html - _Add 'flipped' class to card-container if card is flipped (class binding)_
 2. card.component.html - _Add background image style as 'shield' property to front and back of the card (style binding)_
 3. card.component.html - _Add image source and alternative text using image and name properties (property binding)_

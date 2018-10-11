@@ -2,6 +2,8 @@
 1. terminal - _create card component_
 2. app.component.html - _Insert 'card' component into template_
 
+***
+
 # Exercise: Insert 'card' markup and properties
 1. card.component.html - _insert following markup_
 
@@ -24,11 +26,15 @@
 4. card.component.ts - _Add 'image' property and assign it to '../../../../assets/viking_happy.svg'_
 5. card.component.ts - _Add 'name' property and assign it to 'Happy Viking'_
 
+***
+
 # Exercise: Add flipped class, and background for front and back of card using property bindings
 1. card.component.html - _Add 'flipped' class to card-container if card is flipped (class binding)_
 2. card.component.html - _Add background image style as 'shield' property to front and back of the card (style binding)_
 3. card.component.html - _Add image source and alternative text using image and name properties (property binding)_
 
-[Read more - property binding](https://angular.io/guide/template-syntax#property-binding--property-)
-[Read more - class binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
-[Read more - style binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
+***
+
+* [Read more - property binding](https://angular.io/guide/template-syntax#property-binding--property-)
+* [Read more - class binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
+* [Read more - style binding](https://angular.io/guide/template-syntax#attribute-class-and-style-bindings)
